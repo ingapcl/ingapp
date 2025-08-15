@@ -1,0 +1,1 @@
+-- See previous schema; reuse same schema.sql or copy from earlier ZIP.
